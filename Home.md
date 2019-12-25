@@ -5,13 +5,13 @@
 多條線路提供給大家靈活選擇，請自行選擇最佳線路！（APP正在籌劃開發之中） 本站承諾所有視頻內容永久免費在線播放！
 
 在线视频
-1. http://www.avavav002.xyz
-1. http://www.shaofuyy.xyz
-1. http://www.chunvyy.xyz
-1. http://www.yoyoav.xyz
-1. http://www.yigeseav.xyz
-1. http://www.xiangjiao01.xyz
-1. http://www.luyilu666.xyz
+1. http://www.avavav003.xyz
+1. http://www.shaofuyy01.xyz
+1. http://www.chunvyy01.xyz
+1. http://www.yoyoav01.xyz
+1. http://www.yigeseav01.xyz
+1. http://www.xiangjiao02.xyz
+1. http://www.luyilu777.xyz
 
 导航站
 1. http://www.yaocaodh.xyz
